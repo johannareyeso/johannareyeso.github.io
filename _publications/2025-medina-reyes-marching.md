@@ -1,7 +1,7 @@
 ---
 title: "Marching for Change: Quantifying the Effects of Women’s Rights Protests on Legislation and Femicide in Latin America (with Lily Medina Jara)"
 collection: publications
-status: "Working Papers"
+status: "Work in Progress"
 abstract: "Do protests against violence toward women help reduce it, or do they exacerbate it? Over the past 20
 years, mass demonstrations with feminist causes have dramatically increased across the region. These
 movements have advocated for critical legislative changes, including the legalization of abortion and the
