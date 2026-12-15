@@ -1,5 +1,6 @@
 ---
 title: "When Men Leave: Labor Migration and the Political Rise of Women in Mexico (with Stephanie Zonszein and Antonella Bandiera)"
 collection: publications
-status: "Work in Progress"
+status: "Working Papers"
+abstract: "Does the sustained absence of men through labor migration bring women into political office? Existing research links male migration to women's autonomy and participation, but does not explain how these become formal representation. We argue that male out-migration informally incorporates women into public life, enlarging the local pool of women with public standing, and that this shapes where formal political rights later translate into office. We study the Bracero Program (1942--1964), which issued 4.65 million temporary labor contracts to Mexican men and overlapped with the 1947 reform that allowed women to vote and stand in municipal elections. We combine a panel of mayors with a measure of exposure based on distance to recruitment centers. Difference-in-differences estimates show that more exposed municipalities were more likely to be governed by women, an effect that accrues mainly after the program ended. The results suggest that temporary demographic change can have lasting effects on who governs, by shaping where formal rights are realized."
 ---
